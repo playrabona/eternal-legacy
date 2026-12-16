@@ -1,1 +1,0 @@
-function u(n,t){return t===0?[n[0],n[1]]:[n[1],n[0]]}function e(n,t){return n[t]}function r(n,t){return n[t===0?1:0]}function c(n,t){const s=e(n,t),o=r(n,t);return s>o?1:s<o?-1:0}export{u as f,e as h,c as s,r as t};
